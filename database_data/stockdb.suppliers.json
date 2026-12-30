@@ -1,0 +1,57 @@
+[{
+  "_id": {
+    "$oid": "6a7ff5740f578bc8a5c4f901"
+  },
+  "name": "taikry",
+  "contactName": "sout taikry",
+  "email": "souttaikry099@gmail.com",
+  "phone": "0965917084",
+  "address": "Street 598",
+  "notes": "coaa",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-08-15T05:13:24.685Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-15T05:13:24.685Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a984b1861183aad3b1735e6"
+  },
+  "name": "leng",
+  "contactName": "kimleng",
+  "email": "leng@gmail.com",
+  "phone": "067865445",
+  "address": "598",
+  "notes": "Hair",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-09-02T16:13:12.741Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T16:13:12.741Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9ac1537ca3ca409280b478"
+  },
+  "name": "sok",
+  "contactName": "sok net",
+  "email": "sok@gmail.com",
+  "phone": "0965917084",
+  "address": "598",
+  "notes": "",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-09-04T13:02:11.514Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-04T13:02:11.514Z"
+  },
+  "__v": 0
+}]

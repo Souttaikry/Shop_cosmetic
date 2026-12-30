@@ -1,0 +1,160 @@
+[{
+  "_id": {
+    "$oid": "6a59aecb3fa06e74d6ada324"
+  },
+  "name": "Administrator",
+  "email": "admin@example.com",
+  "password": "$2a$10$Wi0axZexLsL8S2Z6jmJjSuKdHyAM5GER7a5oVF.C9pkKknOEpumh.",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2026-07-17T04:25:47.701Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-22T06:45:08.471Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "name": "taikry",
+  "email": "taikry@gmail.com",
+  "password": "$2a$10$s1QB.7TZlRB2LDEXgpUxAO.Tt1gOcQJ1UX3rA0liIAQKfjSloDXv2",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-07-17T04:29:07.647Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-17T04:29:07.647Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a5af481608225b5212b4fea"
+  },
+  "name": "Nara",
+  "email": "nara@gamil.com",
+  "password": "$2a$10$7zKQ3k0a8j4dRCeI63134u0Nm1IpwmoferBN3iMBRtvvBIVya6Yom",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-07-18T03:35:29.554Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-18T03:35:29.554Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a5f9cf82f448df085bf70a3"
+  },
+  "name": "China",
+  "email": "china@gmail.com",
+  "password": "$2a$10$Ywxg1rsHY5.qqgAm2y7a4OQDIoS4NZu8l5B3Sxqy9WUMtwd98nmna",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-07-21T16:23:20.516Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-21T16:23:20.516Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a61d89fd9af6d9249ff3e51"
+  },
+  "name": "ViVa",
+  "email": "viva@gmail.com",
+  "password": "$2a$10$hxlxlQ/fO6lVie4fqMdFou4gFNXxWLbeekhevScrelSsK90UsJaAW",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-07-23T09:02:23.122Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-23T09:02:23.122Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a7edd2dd7bbc3aa75180f5b"
+  },
+  "name": "GENZ PODCAST",
+  "email": "genzpodcast088@gmail.com",
+  "password": "$2a$10$DdQN8SIxt5482FD1yzO1De9MwcHNgFYwlJ0unEGQIuT1rPYeJle4u",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-08-14T09:17:33.458Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-14T09:17:33.458Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "name": "sout taikry",
+  "email": "souttaikry099@gmail.com",
+  "password": "$2a$10$yevQmUxdDuZ88arqn1F9uuAHs/ewGGLHY.F11WI.4Gi6vee8rCdM.",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-08-15T11:59:05.291Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-15T11:59:05.291Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a984dc56d17ad58d4ffb5cd"
+  },
+  "name": "Leng",
+  "email": "leng@gmail.com",
+  "password": "$2a$10$sPYvUxY2pq.zSJI3IB0W.OuRfkdOFZEUa/kRDGoLVpnrzbdq8IikS",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-09-02T16:24:37.559Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T16:24:37.559Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9abe467ca3ca409280b384"
+  },
+  "name": "sok",
+  "email": "sok@gmail.com",
+  "password": "$2a$10$qEBObIWllZCSXIezxjd0y.HU95fmRbWD83TVLzXJ.RmhrFeZQ0mWy",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-09-04T12:49:10.616Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-04T12:49:10.616Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ab3e4d786d96d94933abecc"
+  },
+  "name": "Taikry",
+  "email": "taikry099@gmail.com",
+  "password": "$2a$10$1CI/lCzZn9ID6NAnZgvqaOpMz0ttf9nJZKR/MTXcThJlNogsJwP6C",
+  "role": "customer",
+  "createdAt": {
+    "$date": "2026-09-23T14:40:23.783Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-23T14:40:23.783Z"
+  },
+  "__v": 0
+}]

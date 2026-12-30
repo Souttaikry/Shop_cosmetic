@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StockLedger Login</title>
+<link rel="stylesheet" href="/css/login.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<main class="auth-shell">
+  <div class="stub">
+    <div class="auth-card">
+
+      <span class="tag-eyebrow">Member sign-in</span>
+      <h1 class="brand-title">Welcome to StockLedger</h1>
+      <p class="brand-sub">Please log in to continue.</p>
+
+      <div id="alertBox" class="alert alert-error" role="alert"></div>
+
+      <form id="loginForm">
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="password" placeholder="Your password" autocomplete="current-password" required>
+            <button type="button" class="toggle-password" id="togglePassword" aria-label="Show password">
+              <i class="fa-solid fa-eye" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="remember">
+          <input type="checkbox" id="remember">
+          <label for="remember">Remember me</label>
+        </div>
+
+        <button class="btn btn-primary" type="submit">Log in</button>
+      </form>
+
+      <p class="form-footer">Don't have an account? <a href="/register.html">Sign up</a></p>
+    </div>
+  </div>
+</main>
+
+<script src="/js/api.js"></script>
+<script>
+// Show / hide password
+const passwordInput = document.getElementById("password");
+const togglePassword = document.getElementById("togglePassword");
+
+togglePassword.addEventListener("click", () => {
+  const show = passwordInput.type === "password";
+  passwordInput.type = show ? "text" : "password";
+  togglePassword.firstElementChild.className = "fa-solid " + (show ? "fa-eye-slash" : "fa-eye");
+  togglePassword.setAttribute("aria-label", show ? "Hide password" : "Show password");
+});
+
+// Login
+const form = document.getElementById("loginForm");
+const alertBox = document.getElementById("alertBox");
+
+function goHome(user) {
+  window.location.href = user.role === "admin" ? "/admin.html" : "/customer.html";
+}
+
+const existing = getSession();
+if (existing) goHome(existing.user);
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  alertBox.classList.remove("show");
+
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+
+  try {
+    const data = await apiFetch("/api/auth/login", {
+      method: "POST",
+      body: JSON.stringify({ email, password })
+    });
+    saveSession(data);
+    goHome(data.user);
+  } catch (err) {
+    alertBox.textContent = err.message;
+    alertBox.classList.add("show");
+  }
+});
+</script>
+</body>
+</html>

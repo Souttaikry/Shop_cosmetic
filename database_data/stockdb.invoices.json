@@ -1,0 +1,884 @@
+[{
+  "_id": {
+    "$oid": "6a97ce049ef26da15591ad71"
+  },
+  "invoiceNumber": "INV-2026-00001",
+  "sale": {
+    "$oid": "6a97ce049ef26da15591ad6d"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "សាប៊ូកក់សក់",
+      "unitPrice": 6,
+      "quantity": 1,
+      "subtotal": 6
+    }
+  ],
+  "subtotal": 6,
+  "total": 6,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 9959",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-02T07:19:32.869Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T07:19:32.869Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a97d0ec7118c965087b0707"
+  },
+  "invoiceNumber": "INV-2026-00002",
+  "sale": {
+    "$oid": "6a97d0ec7118c965087b0703"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "Face Serum",
+      "unitPrice": 20,
+      "quantity": 1,
+      "subtotal": 20
+    }
+  ],
+  "subtotal": 20,
+  "total": 20,
+  "paymentMethod": "cod",
+  "paymentReference": "Pay on delivery",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-02T07:31:56.075Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T07:31:56.075Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a97d1687118c965087b0720"
+  },
+  "invoiceNumber": "INV-2026-00003",
+  "sale": {
+    "$oid": "6a97d1687118c965087b071c"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "ម៉ាសបិទមុខ",
+      "unitPrice": 5,
+      "quantity": 1,
+      "subtotal": 5
+    }
+  ],
+  "subtotal": 5,
+  "total": 5,
+  "paymentMethod": "cod",
+  "paymentReference": "Pay on delivery",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-02T07:34:00.635Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T07:34:00.635Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a97d3ee1a4c1d294d8fbda7"
+  },
+  "invoiceNumber": "INV-2026-00004",
+  "sale": {
+    "$oid": "6a97d3ee1a4c1d294d8fbda3"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "Face Serum",
+      "unitPrice": 20,
+      "quantity": 1,
+      "subtotal": 20
+    }
+  ],
+  "subtotal": 20,
+  "total": 20,
+  "paymentMethod": "cod",
+  "paymentReference": "Pay on delivery",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-02T07:44:46.930Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T07:44:46.930Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a97d3ff1a4c1d294d8fbdb7"
+  },
+  "invoiceNumber": "INV-2026-00005",
+  "sale": {
+    "$oid": "6a97d3ff1a4c1d294d8fbdb3"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "ផ្កាPHKA",
+      "unitPrice": 12.5,
+      "quantity": 1,
+      "subtotal": 12.5
+    }
+  ],
+  "subtotal": 12.5,
+  "total": 12.5,
+  "paymentMethod": "cod",
+  "paymentReference": "Pay on delivery",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-02T07:45:03.192Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T07:45:03.192Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a980918e3d75b534586ab09"
+  },
+  "invoiceNumber": "INV-2026-00006",
+  "sale": {
+    "$oid": "6a980918e3d75b534586ab05"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "Vitamin C Face Serum",
+      "unitPrice": 15,
+      "quantity": 1,
+      "subtotal": 15
+    }
+  ],
+  "subtotal": 15,
+  "total": 15,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 7399",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-02T11:31:36.419Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T11:31:36.419Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a98098ee3d75b534586ab38"
+  },
+  "invoiceNumber": "INV-2026-00007",
+  "sale": {
+    "$oid": "6a98098ee3d75b534586ab34"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "សាប៊ូកក់សក់",
+      "unitPrice": 4,
+      "quantity": 1,
+      "subtotal": 4
+    }
+  ],
+  "subtotal": 4,
+  "total": 4,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 8999",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-02T11:33:34.637Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T11:33:34.637Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9846b692c46d335727d470"
+  },
+  "invoiceNumber": "INV-2026-00008",
+  "sale": {
+    "$oid": "6a9846b692c46d335727d46c"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "សាប៊ូកក់សក់",
+      "unitPrice": 6,
+      "quantity": 1,
+      "subtotal": 6
+    }
+  ],
+  "subtotal": 6,
+  "total": 6,
+  "paymentMethod": "cod",
+  "paymentReference": "Pay on delivery",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-02T15:54:30.555Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T15:54:30.555Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a98485361183aad3b17354d"
+  },
+  "invoiceNumber": "INV-2026-00009",
+  "sale": {
+    "$oid": "6a98485361183aad3b173549"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "Blush",
+      "unitPrice": 11,
+      "quantity": 1,
+      "subtotal": 11
+    }
+  ],
+  "subtotal": 11,
+  "total": 11,
+  "paymentMethod": "cod",
+  "paymentReference": "Pay on delivery",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-02T16:01:23.111Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T16:01:23.111Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a98488561183aad3b173576"
+  },
+  "invoiceNumber": "INV-2026-00010",
+  "sale": {
+    "$oid": "6a98488561183aad3b173572"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "Toner",
+      "unitPrice": 9,
+      "quantity": 1,
+      "subtotal": 9
+    }
+  ],
+  "subtotal": 9,
+  "total": 9,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 8665",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-02T16:02:13.640Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T16:02:13.640Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a98499961183aad3b173588"
+  },
+  "invoiceNumber": "INV-2026-00011",
+  "sale": {
+    "$oid": "6a98499961183aad3b173584"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "ក្រែមបន្ទន់សក់",
+      "unitPrice": 6.5,
+      "quantity": 1,
+      "subtotal": 6.5
+    }
+  ],
+  "subtotal": 6.5,
+  "total": 6.5,
+  "paymentMethod": "cod",
+  "paymentReference": "Pay on delivery",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-02T16:06:49.842Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T16:06:49.842Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9849f961183aad3b17359a"
+  },
+  "invoiceNumber": "INV-2026-00012",
+  "sale": {
+    "$oid": "6a9849f961183aad3b173596"
+  },
+  "customer": {
+    "$oid": "6a805489cfa1ccd595071352"
+  },
+  "customerName": "sout taikry",
+  "customerEmail": "souttaikry099@gmail.com",
+  "items": [
+    {
+      "name": "ម៉ាសបិទមុខ",
+      "unitPrice": 5,
+      "quantity": 1,
+      "subtotal": 5
+    }
+  ],
+  "subtotal": 5,
+  "total": 5,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 6544",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-02T16:08:25.260Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T16:08:25.260Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a984de26d17ad58d4ffb5db"
+  },
+  "invoiceNumber": "INV-2026-00013",
+  "sale": {
+    "$oid": "6a984de26d17ad58d4ffb5d7"
+  },
+  "customer": {
+    "$oid": "6a984dc56d17ad58d4ffb5cd"
+  },
+  "customerName": "Leng",
+  "customerEmail": "leng@gmail.com",
+  "items": [
+    {
+      "name": "Toner",
+      "unitPrice": 9,
+      "quantity": 1,
+      "subtotal": 9
+    }
+  ],
+  "subtotal": 9,
+  "total": 9,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 6555",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-02T16:25:06.103Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T16:25:06.103Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a99b05744277525fc447d2d"
+  },
+  "invoiceNumber": "INV-2026-00014",
+  "sale": {
+    "$oid": "6a99b05744277525fc447d29"
+  },
+  "customer": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "customerName": "taikry",
+  "customerEmail": "taikry@gmail.com",
+  "items": [
+    {
+      "name": "សាប៊ូកក់សក់",
+      "unitPrice": 6,
+      "quantity": 1,
+      "subtotal": 6
+    }
+  ],
+  "subtotal": 6,
+  "total": 6,
+  "paymentMethod": "cod",
+  "paymentReference": "Pay on delivery",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-03T17:37:27.602Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:37:27.602Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a99b12f44277525fc447d5f"
+  },
+  "invoiceNumber": "INV-2026-00015",
+  "sale": {
+    "$oid": "6a99b12f44277525fc447d5b"
+  },
+  "customer": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "customerName": "taikry",
+  "customerEmail": "taikry@gmail.com",
+  "items": [
+    {
+      "name": "ទឹកអនាម័យ",
+      "unitPrice": 3,
+      "quantity": 1,
+      "subtotal": 3
+    }
+  ],
+  "subtotal": 3,
+  "total": 3,
+  "paymentMethod": "cod",
+  "paymentReference": "",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-03T17:41:03.739Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:41:03.739Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a99b13444277525fc447d6a"
+  },
+  "invoiceNumber": "INV-2026-00016",
+  "sale": {
+    "$oid": "6a99b13444277525fc447d66"
+  },
+  "customer": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "customerName": "taikry",
+  "customerEmail": "taikry@gmail.com",
+  "items": [
+    {
+      "name": "ទឹកអនាម័យ",
+      "unitPrice": 3,
+      "quantity": 1,
+      "subtotal": 3
+    }
+  ],
+  "subtotal": 3,
+  "total": 3,
+  "paymentMethod": "cod",
+  "paymentReference": "",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-03T17:41:08.759Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:41:08.759Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a99b13744277525fc447d75"
+  },
+  "invoiceNumber": "INV-2026-00017",
+  "sale": {
+    "$oid": "6a99b13744277525fc447d71"
+  },
+  "customer": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "customerName": "taikry",
+  "customerEmail": "taikry@gmail.com",
+  "items": [
+    {
+      "name": "ទឹកអនាម័យ",
+      "unitPrice": 3,
+      "quantity": 1,
+      "subtotal": 3
+    }
+  ],
+  "subtotal": 3,
+  "total": 3,
+  "paymentMethod": "cod",
+  "paymentReference": "",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-03T17:41:11.224Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:41:11.224Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a99b13c44277525fc447d80"
+  },
+  "invoiceNumber": "INV-2026-00018",
+  "sale": {
+    "$oid": "6a99b13c44277525fc447d7c"
+  },
+  "customer": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "customerName": "taikry",
+  "customerEmail": "taikry@gmail.com",
+  "items": [
+    {
+      "name": "សាប៊ូកក់សក់",
+      "unitPrice": 6,
+      "quantity": 1,
+      "subtotal": 6
+    }
+  ],
+  "subtotal": 6,
+  "total": 6,
+  "paymentMethod": "cod",
+  "paymentReference": "",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-03T17:41:16.897Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:41:16.897Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a99b14044277525fc447d8b"
+  },
+  "invoiceNumber": "INV-2026-00019",
+  "sale": {
+    "$oid": "6a99b14044277525fc447d87"
+  },
+  "customer": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "customerName": "taikry",
+  "customerEmail": "taikry@gmail.com",
+  "items": [
+    {
+      "name": "ក្រែមបន្ទន់សក់",
+      "unitPrice": 6.5,
+      "quantity": 1,
+      "subtotal": 6.5
+    }
+  ],
+  "subtotal": 6.5,
+  "total": 6.5,
+  "paymentMethod": "cod",
+  "paymentReference": "",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-03T17:41:20.114Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:41:20.114Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a99b14244277525fc447d96"
+  },
+  "invoiceNumber": "INV-2026-00020",
+  "sale": {
+    "$oid": "6a99b14244277525fc447d92"
+  },
+  "customer": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "customerName": "taikry",
+  "customerEmail": "taikry@gmail.com",
+  "items": [
+    {
+      "name": "ក្រែមបន្ទន់សក់",
+      "unitPrice": 6.5,
+      "quantity": 1,
+      "subtotal": 6.5
+    }
+  ],
+  "subtotal": 6.5,
+  "total": 6.5,
+  "paymentMethod": "cod",
+  "paymentReference": "",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-03T17:41:22.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:41:22.912Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a99b1d644277525fc447def"
+  },
+  "invoiceNumber": "INV-2026-00021",
+  "sale": {
+    "$oid": "6a99b1d644277525fc447deb"
+  },
+  "customer": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "customerName": "taikry",
+  "customerEmail": "taikry@gmail.com",
+  "items": [
+    {
+      "name": "Lip Balm",
+      "unitPrice": 5.5,
+      "quantity": 1,
+      "subtotal": 5.5
+    }
+  ],
+  "subtotal": 5.5,
+  "total": 5.5,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 6899",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-03T17:43:50.314Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:43:50.314Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a99b20f44277525fc447dfb"
+  },
+  "invoiceNumber": "INV-2026-00022",
+  "sale": {
+    "$oid": "6a99b20f44277525fc447df7"
+  },
+  "customer": {
+    "$oid": "6a59af9339f458108e46f344"
+  },
+  "customerName": "taikry",
+  "customerEmail": "taikry@gmail.com",
+  "items": [
+    {
+      "name": "Lip Balm",
+      "unitPrice": 5.5,
+      "quantity": 1,
+      "subtotal": 5.5
+    }
+  ],
+  "subtotal": 5.5,
+  "total": 5.5,
+  "paymentMethod": "cod",
+  "paymentReference": "",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-03T17:44:47.970Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:44:47.970Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9a8e461cbf0246f92d2df6"
+  },
+  "invoiceNumber": "INV-2026-00023",
+  "sale": {
+    "$oid": "6a9a8e461cbf0246f92d2df2"
+  },
+  "customer": {
+    "$oid": "6a984dc56d17ad58d4ffb5cd"
+  },
+  "customerName": "Leng",
+  "customerEmail": "leng@gmail.com",
+  "items": [
+    {
+      "name": "សាប៊ូកក់សក់",
+      "unitPrice": 6,
+      "quantity": 1,
+      "subtotal": 6
+    }
+  ],
+  "subtotal": 6,
+  "total": 6,
+  "paymentMethod": "cod",
+  "paymentReference": "Pay on delivery",
+  "status": "pending",
+  "createdAt": {
+    "$date": "2026-09-04T09:24:22.732Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-04T09:24:22.732Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9abec77ca3ca409280b38f"
+  },
+  "invoiceNumber": "INV-2026-00024",
+  "sale": {
+    "$oid": "6a9abec77ca3ca409280b38b"
+  },
+  "customer": {
+    "$oid": "6a9abe467ca3ca409280b384"
+  },
+  "customerName": "sok",
+  "customerEmail": "sok@gmail.com",
+  "items": [
+    {
+      "name": "ក្រែមការពារកម្តៅថ្ងៃ",
+      "unitPrice": 8.5,
+      "quantity": 1,
+      "subtotal": 8.5
+    }
+  ],
+  "subtotal": 8.5,
+  "total": 8.5,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 3456",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-04T12:51:19.775Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-04T12:51:19.775Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9ac2197ca3ca409280b4d3"
+  },
+  "invoiceNumber": "INV-2026-00025",
+  "sale": {
+    "$oid": "6a9ac2197ca3ca409280b4cf"
+  },
+  "customer": {
+    "$oid": "6a984dc56d17ad58d4ffb5cd"
+  },
+  "customerName": "Leng",
+  "customerEmail": "leng@gmail.com",
+  "items": [
+    {
+      "name": "ទឹកអនាម័យបុរស",
+      "unitPrice": 5,
+      "quantity": 36,
+      "subtotal": 180
+    }
+  ],
+  "subtotal": 180,
+  "total": 180,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 3456",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-04T13:05:29.568Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-04T13:05:29.568Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ab3e51f86d96d94933abed7"
+  },
+  "invoiceNumber": "INV-2026-00026",
+  "sale": {
+    "$oid": "6ab3e51f86d96d94933abed3"
+  },
+  "customer": {
+    "$oid": "6ab3e4d786d96d94933abecc"
+  },
+  "customerName": "Taikry",
+  "customerEmail": "taikry099@gmail.com",
+  "items": [
+    {
+      "name": "Cleansing Oil",
+      "unitPrice": 14,
+      "quantity": 1,
+      "subtotal": 14
+    }
+  ],
+  "subtotal": 14,
+  "total": 14,
+  "paymentMethod": "card",
+  "paymentReference": "Card ending 6499",
+  "status": "paid",
+  "createdAt": {
+    "$date": "2026-09-23T14:41:35.924Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-23T14:41:35.924Z"
+  },
+  "__v": 0
+}]

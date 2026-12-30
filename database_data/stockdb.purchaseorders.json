@@ -1,0 +1,105 @@
+[{
+  "_id": {
+    "$oid": "6a7ff5ce0f578bc8a5c4f909"
+  },
+  "supplier": {
+    "$oid": "6a7ff5740f578bc8a5c4f901"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "6a5ee5f645de6b05c73f2c96"
+      },
+      "name": "ក្រែមការពារកម្តៅថ្ងៃ",
+      "quantity": 8,
+      "unitCost": 30,
+      "subtotal": 240
+    },
+    {
+      "product": {
+        "$oid": "6a5ee5f645de6b05c73f2c98"
+      },
+      "name": "សាប៊ូកក់សក់",
+      "quantity": 1,
+      "unitCost": 20,
+      "subtotal": 20
+    }
+  ],
+  "totalCost": 260,
+  "status": "received",
+  "notes": "",
+  "receivedAt": {
+    "$date": "2026-08-15T05:15:04.340Z"
+  },
+  "createdAt": {
+    "$date": "2026-08-15T05:14:54.047Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-15T05:15:04.340Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a8d13a430cb42cc24bae3c6"
+  },
+  "supplier": {
+    "$oid": "6a7ff5740f578bc8a5c4f901"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "6a8d0f3330cb42cc24bae3a9"
+      },
+      "name": "សេរ៉ូមវីតាមីន C បំភ្លឺស្បែក",
+      "quantity": 1,
+      "unitCost": 0,
+      "subtotal": 0
+    }
+  ],
+  "totalCost": 0,
+  "status": "received",
+  "notes": "",
+  "receivedAt": {
+    "$date": "2026-08-25T04:01:50.541Z"
+  },
+  "createdAt": {
+    "$date": "2026-08-25T04:01:40.597Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-25T04:01:50.542Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9ac19a7ca3ca409280b4a3"
+  },
+  "supplier": {
+    "$oid": "6a9ac1537ca3ca409280b478"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "6a9ac0b17ca3ca409280b41d"
+      },
+      "name": "ទឹកអនាម័យបុរស",
+      "quantity": 20,
+      "unitCost": 5,
+      "subtotal": 100
+    }
+  ],
+  "totalCost": 100,
+  "status": "received",
+  "notes": "",
+  "receivedAt": {
+    "$date": "2026-09-04T13:04:02.832Z"
+  },
+  "createdAt": {
+    "$date": "2026-09-04T13:03:22.729Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-04T13:04:02.833Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Jost:wght@400;500;600&display=swap');
+
+/* StockLedger register: cosmetic style. Blush backdrop, arched card, plum lipstick accents. */
+:root{
+  --navy:#f3cfd2;   /* blush backdrop */
+  --blue:#7a2448;   /* plum */
+  --blue-dark:#5c1835;
+  --amber:#c9986b;  /* rose gold */
+  --ink:#3a1f2b;
+  --gray:#7d5f6b;
+  --line:#e3c3c8;
+  --white:#fffafa;
+}
+*{ box-sizing:border-box; }
+body{ margin:0; font-family:'Jost',system-ui,sans-serif; color:var(--ink); background:linear-gradient(160deg,#fbe9e7,var(--navy)); }
+
+.auth-shell{ min-height:100vh; display:flex; align-items:center; justify-content:center; padding:32px 16px; }
+.stub{ width:100%; max-width:420px; }
+.auth-card{ background:var(--white); border:1px solid var(--amber); border-radius:210px 210px 28px 28px;
+  padding:72px 40px 36px; box-shadow:0 24px 60px rgba(122,36,72,.18); }
+
+.tag-eyebrow{ display:block; text-align:center; font-weight:500; font-size:14px; color:var(--blue); margin-bottom:24px; }
+.brand-title{ font-family:'Bodoni Moda',Georgia,serif; font-weight:500; text-align:center; font-size:28px; line-height:1.25; margin:0 0 6px; }
+.brand-sub{ text-align:center; margin:0 0 24px; font-size:14px; color:var(--gray); }
+
+.alert{ display:none; padding:12px 14px; border-radius:6px; margin-bottom:18px; font-size:13px; }
+.alert.show{ display:block; }
+.alert-error{ background:#fdecea; color:#a32a1d; }
+.alert-success{ background:#e7f5ec; color:#1d6b3a; }
+
+.field{ display:flex; flex-direction:column; gap:6px; margin-bottom:18px; }
+.field label{ font-size:13px; font-weight:600; }
+.field input{ width:100%; padding:12px 14px; font:inherit; font-size:15px; color:var(--ink);
+  background:var(--white); border:1.5px solid var(--line); border-radius:999px; }
+.field input:focus{ outline:none; border-color:var(--blue); box-shadow:0 0 0 3px rgba(122,36,72,.18); }
+.field input:user-invalid{ border-color:#c0392b; }
+
+.password-wrap{ position:relative; }
+.password-wrap input{ padding-right:46px; }
+.toggle-password{ position:absolute; right:4px; top:50%; transform:translateY(-50%);
+  background:none; border:0; padding:8px; color:var(--gray); cursor:pointer; }
+
+.remember{ display:flex; align-items:center; gap:8px; margin-bottom:20px; font-size:13px; color:var(--gray); }
+.remember input{ width:16px; height:16px; margin:0; accent-color:var(--blue); }
+
+.btn{ width:100%; padding:13px; border:0; border-radius:999px; font:inherit; font-weight:500; cursor:pointer; }
+.btn-primary{ background:var(--blue); color:var(--white); }
+.btn-primary:hover{ background:var(--blue-dark); }
+
+.form-footer{ margin:22px 0 0; text-align:center; font-size:13px; color:var(--gray); }
+.form-footer a{ color:var(--blue); font-weight:600; }
+
+.btn:focus-visible, .toggle-password:focus-visible, .remember input:focus-visible,
+.form-footer a:focus-visible{ outline:3px solid var(--amber); outline-offset:2px; }
+
+@media (max-width:480px){
+  .auth-card{ padding:64px 24px 28px; }
+  .brand-title{ font-size:22px; }
+}
+
+/* register.html has no .stub wrapper, so the card sets its own width */
+.auth-card{ width:100%; max-width:420px; }

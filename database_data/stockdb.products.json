@@ -1,0 +1,526 @@
+[{
+  "_id": {
+    "$oid": "6a5b0f97608225b5212b50b5"
+  },
+  "name": "ទឹកសម្អាតមុខ",
+  "sku": "SKU002",
+  "category": "Personal Care",
+  "price": 2.6,
+  "stock": 30,
+  "lowStockThreshold": 6,
+  "description": "",
+  "imageUrl": "/image/ទឹកលាងមុខ.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-18T05:31:03.196Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-16T08:45:02.427Z"
+  },
+  "__v": 0,
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5dbad314aa6a87ae77d214"
+  },
+  "name": "ម៉ាសបិទមុខ",
+  "sku": "SKU003",
+  "category": "Skincare",
+  "price": 5,
+  "stock": 28,
+  "lowStockThreshold": 6,
+  "description": "",
+  "imageUrl": "/image/ម៉ាសបិទមុខ.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-20T06:06:11.979Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T16:08:25.257Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5dbad314aa6a87ae77d215"
+  },
+  "name": "ទឹកអនាម័យ",
+  "sku": "SKU004",
+  "category": "Skincare",
+  "price": 3,
+  "stock": 27,
+  "lowStockThreshold": 6,
+  "description": "",
+  "imageUrl": "/image/ទឹកអនាម័យ.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-20T06:06:11.979Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:41:11.220Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5dbad314aa6a87ae77d216"
+  },
+  "name": "ផ្កាPHKA",
+  "sku": "SKU005",
+  "category": "Skincare",
+  "price": 12.5,
+  "stock": 29,
+  "lowStockThreshold": 10,
+  "description": "",
+  "imageUrl": "/image/ផ្កា.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-20T06:06:11.979Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T07:45:03.188Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5de3467a64ecbadfd7a51e"
+  },
+  "name": "ហ្វូមលាងមុខ",
+  "sku": "SKU006",
+  "category": "Personal Care",
+  "price": 2.5,
+  "stock": 30,
+  "lowStockThreshold": 3,
+  "description": "",
+  "imageUrl": "/image/ហ្វូមលាងមុខ.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-20T08:58:46.880Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-13T17:02:38.822Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5ee52145de6b05c73f2c94"
+  },
+  "name": "សាប៊ូកក់សក់",
+  "sku": "SKU007",
+  "category": "Personal Care",
+  "price": 4,
+  "stock": 27,
+  "lowStockThreshold": 5,
+  "description": "សាប៊ូកក់សក់សម្រាប់សក់មានសុខភាពល្អ",
+  "imageUrl": "/image/សាប៊ូកក់សក់.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-21T03:18:57.614Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T11:33:34.633Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5ee5f645de6b05c73f2c96"
+  },
+  "name": "ក្រែមការពារកម្តៅថ្ងៃ",
+  "sku": "SKU009",
+  "category": "Skincare",
+  "price": 8.5,
+  "stock": 26,
+  "lowStockThreshold": 5,
+  "description": "Sunscreen SPF50+",
+  "imageUrl": "/image/sunscreen.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-21T03:22:30.447Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-04T12:51:19.747Z"
+  },
+  "discount": 0,
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5ee5f645de6b05c73f2c97"
+  },
+  "name": "ក្រែមផ្តល់សំណើម",
+  "sku": "SKU010",
+  "category": "Skincare",
+  "price": 7,
+  "stock": 30,
+  "lowStockThreshold": 4,
+  "description": "Moisturizer សម្រាប់ស្បែកស្ងួត",
+  "imageUrl": "/image/moisturizer.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-21T03:22:30.447Z"
+  },
+  "updatedAt": {
+    "$date": "2026-07-21T04:24:43.973Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5ee5f645de6b05c73f2c98"
+  },
+  "name": "សាប៊ូកក់សក់",
+  "sku": "SKU011",
+  "category": "Hair Care",
+  "price": 6,
+  "stock": 23,
+  "lowStockThreshold": 6,
+  "description": "សាប៊ូកក់សក់ជួយឱ្យសក់ទន់រលោង",
+  "imageUrl": "/image/shampoo.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-21T03:22:30.447Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-04T09:24:22.714Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5ee5f645de6b05c73f2c99"
+  },
+  "name": "ក្រែមបន្ទន់សក់",
+  "sku": "SKU012",
+  "category": "Hair Care",
+  "price": 6.5,
+  "stock": 26,
+  "lowStockThreshold": 5,
+  "description": "Conditioner សម្រាប់សក់ទន់រលោង",
+  "imageUrl": "/image/conditioner.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-21T03:22:30.447Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:41:22.909Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5ee5f645de6b05c73f2c9a"
+  },
+  "name": "ក្រែមលាបបបូរមាត់",
+  "sku": "SKU013",
+  "category": "Makeup",
+  "price": 4.5,
+  "stock": 30,
+  "lowStockThreshold": 8,
+  "description": "Lip Balm ផ្តល់សំណើមដល់បបូរមាត់",
+  "imageUrl": "/image/lip-balm.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-21T03:22:30.447Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-13T16:59:33.934Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a5ee5f645de6b05c73f2c9b"
+  },
+  "name": "ទឹកអប់",
+  "sku": "SKU014",
+  "category": "Fragrance",
+  "price": 15,
+  "stock": 30,
+  "lowStockThreshold": 3,
+  "description": "Perfume ក្លិនក្រអូបជាប់បានយូរ",
+  "imageUrl": "/image/perfume.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-07-21T03:22:30.447Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-29T12:07:17.371Z"
+  },
+  "discount": 0,
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a7ff9b4c7f93b4431099b1d"
+  },
+  "name": "Cleansing Oil",
+  "sku": "SKU015",
+  "category": "Skincare",
+  "price": 14,
+  "discount": 10,
+  "stock": 29,
+  "lowStockThreshold": 5,
+  "description": "Gentle cleansing oil for removing makeup and impurities",
+  "imageUrl": "/image/Cleansing Oil.jpg",
+  "active": true,
+  "cost": 1.5,
+  "updatedAt": {
+    "$date": "2026-09-23T14:41:35.910Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a7ff9b4c7f93b4431099b1e"
+  },
+  "name": "Toner",
+  "sku": "SKU016",
+  "category": "Skincare",
+  "price": 9,
+  "discount": 15,
+  "stock": 28,
+  "lowStockThreshold": 5,
+  "description": "Refreshing toner for clean and hydrated skin",
+  "imageUrl": "/image/Toner.jpg",
+  "active": true,
+  "updatedAt": {
+    "$date": "2026-09-02T16:25:06.093Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a7ff9b4c7f93b4431099b1f"
+  },
+  "name": "Eye Cream",
+  "sku": "SKU017",
+  "category": "Skincare",
+  "price": 16,
+  "discount": 20,
+  "stock": 30,
+  "lowStockThreshold": 5,
+  "description": "Eye cream for moisturizing the delicate eye area",
+  "imageUrl": "/image/Eye Cream.jpg",
+  "active": true,
+  "updatedAt": {
+    "$date": "2026-08-26T17:42:33.922Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a7ff9b4c7f93b4431099b20"
+  },
+  "name": "Face Serum",
+  "sku": "SKU018",
+  "category": "Skincare",
+  "price": 20,
+  "discount": 25,
+  "stock": 28,
+  "lowStockThreshold": 5,
+  "description": "Nourishing face serum for healthy-looking skin",
+  "imageUrl": "/image/Face Serum.jpg",
+  "active": true,
+  "cost": 1.5,
+  "updatedAt": {
+    "$date": "2026-09-02T07:44:46.918Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a7ff9b4c7f93b4431099b21"
+  },
+  "name": "Blush",
+  "sku": "SKU019",
+  "category": "Makeup",
+  "price": 11,
+  "discount": 15,
+  "stock": 29,
+  "lowStockThreshold": 5,
+  "description": "Natural color blush for a beautiful look",
+  "imageUrl": "/image/Blush.jpg",
+  "active": true,
+  "updatedAt": {
+    "$date": "2026-09-02T16:01:23.100Z"
+  },
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a7ff9b4c7f93b4431099b22"
+  },
+  "name": "Eyeshadow Palette",
+  "sku": "SKU020",
+  "category": "Makeup",
+  "price": 22,
+  "discount": 30,
+  "stock": 30,
+  "lowStockThreshold": 3,
+  "description": "Beautiful eyeshadow palette with multiple colors",
+  "imageUrl": "/image/Eyeshadow Palette.jpg",
+  "active": true,
+  "cost": 1.5
+},
+{
+  "_id": {
+    "$oid": "6a9113563a098551e7babd2e"
+  },
+  "name": "Vitamin C Face Serum",
+  "sku": "SKU024",
+  "category": "Skincare",
+  "price": 15,
+  "cost": 7,
+  "stock": 29,
+  "lowStockThreshold": 5,
+  "soldCount": 275,
+  "description": "Brightening vitamin C serum for daily use.",
+  "imageUrl": "/uploads/products/product-placeholder.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-08-28T04:49:26.669Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-02T11:31:36.400Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9115f83a098551e7babd2f"
+  },
+  "name": "Face Mask",
+  "sku": "SKU025",
+  "category": "Skincare",
+  "price": 25,
+  "cost": 15,
+  "stock": 30,
+  "lowStockThreshold": 5,
+  "soldCount": 267,
+  "description": "Brightening vitamin C serum for daily use.",
+  "imageUrl": "/uploads/products/Face_Mask.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-08-28T05:00:40.978Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-28T05:00:40.978Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9116423a098551e7babd30"
+  },
+  "name": "Hydrating Sheet Mask",
+  "sku": "SKU026",
+  "category": "Skincare",
+  "price": 3.5,
+  "cost": 1.2,
+  "stock": 30,
+  "lowStockThreshold": 10,
+  "soldCount": 245,
+  "description": "Deeply hydrating sheet mask with hyaluronic acid.",
+  "imageUrl": "/uploads/products/Hydrating_Sheet_Mask.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-08-28T05:01:54.646Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-28T05:01:54.646Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9116423a098551e7babd31"
+  },
+  "name": "Sunscreen SPF50",
+  "sku": "SKU027",
+  "category": "Skincare",
+  "price": 14,
+  "cost": 6,
+  "stock": 55,
+  "lowStockThreshold": 8,
+  "soldCount": 312,
+  "description": "Broad spectrum SPF50 sunscreen, lightweight finish.",
+  "imageUrl": "/uploads/products/Sunscreen_SPF50.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-08-28T05:01:54.646Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-28T05:01:54.646Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9116423a098551e7babd32"
+  },
+  "name": "Lip Balm",
+  "sku": "SKU028",
+  "category": "Makeup",
+  "price": 5.5,
+  "cost": 2,
+  "stock": 97,
+  "lowStockThreshold": 15,
+  "soldCount": 198,
+  "description": "Nourishing tinted lip balm with shea butter.",
+  "imageUrl": "/uploads/products/Lip_Balm.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-08-28T05:01:54.646Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-03T17:44:47.966Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a9116423a098551e7babd33"
+  },
+  "name": "Hair Serum",
+  "sku": "SKU029",
+  "category": "Personal Care",
+  "price": 11,
+  "cost": 4.5,
+  "stock": 48,
+  "lowStockThreshold": 6,
+  "soldCount": 176,
+  "description": "Anti-frizz hair serum for smooth, shiny hair.",
+  "imageUrl": "/uploads/products/Hair_Serum.jpg",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-08-28T05:01:54.646Z"
+  },
+  "updatedAt": {
+    "$date": "2026-08-28T05:01:54.646Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6ab3e6d286d96d94933abf60"
+  },
+  "name": "ក្រែមការពារកម្តៅថ្ងៃ",
+  "sku": "SKU030",
+  "category": "Skincare",
+  "price": 12,
+  "cost": 6,
+  "stock": 40,
+  "lowStockThreshold": 10,
+  "description": "",
+  "imageUrl": "",
+  "active": true,
+  "createdAt": {
+    "$date": "2026-09-23T14:48:50.885Z"
+  },
+  "updatedAt": {
+    "$date": "2026-09-23T14:48:50.885Z"
+  },
+  "__v": 0
+}]
