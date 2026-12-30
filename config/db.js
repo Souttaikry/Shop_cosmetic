@@ -1,3 +1,5 @@
+const mongoose = require("mongoose");
+
 let connecting = null;
 
 async function connectDB() {
@@ -16,3 +18,5 @@ async function connectDB() {
   }
   await connecting;
 }
+
+module.exports = connectDB;
