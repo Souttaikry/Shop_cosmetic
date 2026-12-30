@@ -9,7 +9,11 @@ const router = express.Router();
 
 // ---- Image upload (from the admin's computer) ----
 const uploadDir = path.join(__dirname, "..", "public", "uploads", "products");
-fs.mkdirSync(uploadDir, { recursive: true });
+try {
+  fs.mkdirSync(uploadDir, { recursive: true });
+} catch (err) {
+  console.warn("Upload folder is read-only here:", err.message); // e.g. on Vercel
+}
 
 const storage = multer.diskStorage({
   destination: (req, file, cb) => cb(null, uploadDir),

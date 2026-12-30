@@ -57,3 +57,24 @@ app.listen(PORT, async () => {
 connectDB().catch((err) => {
   console.error("MongoDB connection failed:", err.message);
 });
+
+app.use("/api", async (req, res, next) => {
+  try {
+    await connectDB();
+    next();
+  } catch (err) {
+    console.error(err.message);
+    res.status(503).json({ message: "Cannot connect to the database." });
+  }
+});
+
+if (require.main === module && !process.env.VERCEL) {
+  app.listen(PORT, async () => {
+    console.log(`Server running on http://localhost:${PORT}`);
+    const open = (await import("open")).default;
+    open(`http://localhost:${PORT}/customer.html`);
+  });
+  connectDB().catch((err) => console.error(err.message));
+}
+
+module.exports = app;
