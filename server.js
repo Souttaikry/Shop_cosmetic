@@ -43,9 +43,12 @@ const PORT = process.env.PORT || 5000;
 // Start listening and open the shop page immediately — don't make the
 // customer wait on the database connection before the page even opens.
 app.listen(PORT, async () => {
-  console.log(`Server running on http://localhost:${PORT}`);
-  const open = (await import("open")).default;
-  open(`http://localhost:${PORT}/customer.html`);
+  console.log(`Server running on port ${PORT}`);
+  // Only auto-open the browser in local development — never on a host like Vercel
+  if (process.env.NODE_ENV !== "production") {
+    const open = (await import("open")).default;
+    open(`http://localhost:${PORT}/customer.html`);
+  }
 });
 
 // Connect to MongoDB in the background. The page is already open by the
